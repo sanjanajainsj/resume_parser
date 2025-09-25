@@ -1,0 +1,14 @@
+python-dotenv
+langchain
+langchain-core
+langchain-openai
+llama-index
+llama-parse
+# google-genai
+langchain-google-genai
+pydantic
+scikit-learn
+python-Levenshtein
+pdfplumber
+pymupdf4llm
+python-docx
